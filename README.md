@@ -1,7 +1,7 @@
 # 🚀 BitCards - > Learn electronics like LEGO — plug, play, and understand circuits instantly.
 <img width="820" height="200" alt="bitcards banner" src="https://github.com/user-attachments/assets/bed473a4-12e2-4efa-9216-0f22e5cd3e1e" />
 
-![Status](https://img.shields.io/badge/status-in%20development-orange)
+![Status](https://img.shields.io/badge/status-ready-green)
 ![Platform](https://img.shields.io/badge/platform-Windows-blue)
 ![Version](https://img.shields.io/badge/version-v0.1-green)
 
@@ -22,7 +22,7 @@ BitCards combines **physical hardware cards** with a **desktop application** to 
 
 ## 💻 Download
 
-👉 **Download the BitCards App**
+👉 **Download the BitCards Platform**
 
 [⬇ Download for Windows (.exe)](https://platform.argas-solutions.com/releases/BitCards%20-%20Modular%20STEM%20Learning%20System-Setup-1.0.10.exe)
 ---
@@ -52,12 +52,6 @@ Works with:
 - Makers
 - Engineers
 - STEM educators
-
----
-
-## 🚀 Status
-
-Currently in development — early access coming soon.
 
 ---
 
